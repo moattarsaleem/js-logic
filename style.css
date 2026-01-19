@@ -16,7 +16,7 @@ html, body{
 }
 
 .main_container{
-    background-color: #500f34;
+    background-color: #500f34 !important;
     height: 500px;
     width: 350px;
     border-radius: 20px;
@@ -74,7 +74,7 @@ color{
 #add{
     font-weight: bold;
     background-color: rgb(177, 130, 130);
-    color:#500f34; 
+    color:#500f34 !important; 
     box-shadow:0 8px 16px 0 rgba(0,0,0,0.6);
 }
 
@@ -85,7 +85,7 @@ color{
 
 .heading{
    text-align: center;
-    color: #380221;
+    color: #380221 !important;
 font-family: 'Billabong', 'Pacifico', 'Lobster', cursive;
     margin-bottom: 20px;
     font-size: 40px;
@@ -97,4 +97,8 @@ font-family: 'Billabong', 'Pacifico', 'Lobster', cursive;
       height: 500px;
     width: 320px;
     }
+
+
+
+    
 }
